@@ -75,5 +75,8 @@ function repeat(times, action) {
    
   setTimeout(() => show("D4", "this runs later"), 1000);
   show("D5", "this runs first");
-  
+  console.log(percent(1, 2));   // a declaration can be called before it is written
+console.log(isPass(60));      // an arrow function stored in a const cannot
+
+
   
